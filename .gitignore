@@ -1,0 +1,26 @@
+# 빌드 결과물 (build.ps1 로 생성)
+bin/
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+*.res
+
+# 실행 시 생성되는 사용자 설정
+*.ini
+
+# 에디터 / IDE
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Claude Code 로컬 설정
+.claude/settings.local.json
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
